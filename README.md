@@ -1,2 +1,2 @@
-# Detecci-n-de-intrusos
-Programa de detección de intrusos en Java con OpenCV.
+# Intruder detector
+A Java program with OpenCV to detect intruders
